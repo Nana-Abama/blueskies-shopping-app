@@ -14,7 +14,7 @@ const PRODUCTS = [
     category: " Fruit Juices",
     description: "A delicious blend of mango, orange, and banana.",
     image: "images/drink.jpeg",
-    price: 45.00
+    price: 40.00
   },
 
   {

@@ -23,7 +23,7 @@ const PRODUCTS = [
     category: " Fruit Juices",
     description: "A refreshing combination of pineapple, ginger, and mango.",
     image: "images/drink2.jpeg",
-    price: 40.00
+    price: 55.00
   },
 
   {
